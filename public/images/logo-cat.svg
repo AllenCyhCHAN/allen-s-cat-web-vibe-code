@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect width="256" height="256" rx="32" fill="#0a0a0a"/>
+  <g filter="url(#glow)">
+    <path d="M64 104c0-24 8-45 24-62l24 22c6-2 12-3 16-3s10 1 16 3l24-22c16 17 24 38 24 62 0 32-20 56-48 68v16h-48v-16c-28-12-48-36-48-68z" fill="#39FF88"/>
+  </g>
+  <circle cx="100" cy="116" r="10" fill="#0a0a0a"/>
+  <circle cx="156" cy="116" r="10" fill="#0a0a0a"/>
+  <path d="M96 152c10 8 22 12 32 12s22-4 32-12" stroke="#0a0a0a" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <filter id="glow" x="0" y="0" width="256" height="256" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+</svg>
